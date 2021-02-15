@@ -2,7 +2,7 @@
 - Android Debug Bridge (adb) 
 
 ## Instrucciones
-Se necesitan habilitar la opción del ADB que tiene incorporada BlueStacks.
+Se necesita habilitar la opción del ADB que tiene incorporada BlueStacks.
  
 ![BlueStacksADB](https://github.com/procesoseficientes/base-conocimientos-soporte/blob/master/images/BlueStacks-ADB.png)
 
