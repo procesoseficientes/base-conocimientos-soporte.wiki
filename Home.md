@@ -7,4 +7,4 @@
 * [Como cancelar una tarea que ya fue pickeada](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Como-cancelar-una-tarea-que-ya-fue-pickeada)
 
 # Como contribuir con la wiki
-[Sintaxis md (Lenguaje de la wiki)](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links)
+[Sintaxis md (Lenguaje de la wiki)](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
