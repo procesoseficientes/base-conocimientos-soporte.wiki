@@ -1,5 +1,5 @@
 * Documentación
 
-* Errores
+* [Errores](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Errores)
 
 * Guías
