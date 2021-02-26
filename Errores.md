@@ -1,1 +1,1 @@
-* [Error HTTP 500.22 - Internal Server Error](https://cutt.ly/dlPe3EW)
+* [Error HTTP 500.22 - Internal Server Error](https://cutt.ly/RlPyR45)
