@@ -1,4 +1,4 @@
-`DECLARE @OldSchema VARCHAR(200)
+```DECLARE @OldSchema VARCHAR(200)
 DECLARE @NewSchema VARCHAR(200)
 DECLARE @SQL nvarchar(4000)
 SET @OldSchema = 'dbo'
@@ -20,4 +20,5 @@ BEGIN
 END
 CLOSE tableCursor 
 DEALLOCATE tableCursor 
-PRINT '*** Finished ***`
+PRINT '*** Finished ***
+```
