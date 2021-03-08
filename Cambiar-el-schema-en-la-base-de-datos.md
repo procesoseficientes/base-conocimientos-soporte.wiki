@@ -1,3 +1,7 @@
+1. Asignar a la variable @OldSchema el esquema que se desea cambiar.
+
+2. Asignar a la variable @NewSchema el nuevo esquema.
+
 ```DECLARE @OldSchema VARCHAR(200)
 DECLARE @NewSchema VARCHAR(200)
 DECLARE @SQL nvarchar(4000)
