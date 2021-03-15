@@ -1,5 +1,4 @@
 ## Menu
-
 * [Pasar servicios de node js como servicios windows ](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Pasar-servicios-de-node-js-como-servicios-windows). 
 
 * [Como cancelar una tarea que ya fue pickeada](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Como-cancelar-una-tarea-que-ya-fue-pickeada)
@@ -9,20 +8,25 @@
 * [Cambiar esquema en Base de datos](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Cambiar-el-schema-en-la-base-de-datos)
 
 ### Debugging
+---
 #### Móvil
 
 * [Conectar BlueStacks a debugg de crhome](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Conectar-BlueStacks-a-debugg-de-crhome)
 
 #### Computador
 
+
 ### Proyectos
+---
 * [Sonda Presales](https://github.com/procesoseficientes/guia-cliente/blob/master/Sonda.configREADME.md)
 * Sonda Mayoreo
 * [WMS - BackOffice](https://github.com/procesoseficientes/swift-wms-windows/wiki)
 * [Hand Held WMS](https://github.com/procesoseficientes/swift-wms-android/wiki)
 * [Base de datos WMS](https://github.com/procesoseficientes/swift-wms-database)
 
+
 ### Implementaciones
+---
 * Interfaz WMS
 * Sonda Mayoreo
 
