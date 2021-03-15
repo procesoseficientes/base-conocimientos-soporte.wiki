@@ -12,7 +12,10 @@
 
 ### Proyectos
 * [Sonda Presales](https://github.com/procesoseficientes/guia-cliente/blob/master/Sonda.configREADME.md)
+* Sonda Mayoreo
 * [WMS - BackOffice](https://github.com/procesoseficientes/swift-wms-windows/wiki)
+* [Hand Held WMS](https://github.com/procesoseficientes/swift-wms-android/wiki)
+* [Base de datos WMS](https://github.com/procesoseficientes/swift-wms-database)
 
 # Como contribuir con la wiki
 [Sintaxis md (Lenguaje de la wiki)](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
