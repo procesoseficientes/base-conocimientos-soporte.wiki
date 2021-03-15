@@ -10,5 +10,8 @@
 
 * [Cambiar esquema en Base de datos](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Cambiar-el-schema-en-la-base-de-datos)
 
+### Proyectos
+* [Sonda Presales](https://github.com/procesoseficientes/guia-cliente/blob/master/Sonda.configREADME.md)
+
 # Como contribuir con la wiki
 [Sintaxis md (Lenguaje de la wiki)](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
