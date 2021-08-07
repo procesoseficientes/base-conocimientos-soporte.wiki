@@ -8,14 +8,14 @@ Los mensajes de primer respuesta son necesarios enterar al cliente de que su sol
 
 - PRIORIDAD ALTA <br>
 
-      Buen día [Persona a quien se dirige],
+      Buen día [@Persona a quien se dirige],
       
       Hemos recibido su solicitud, en breve le estaremos informando cualquier avance por esta vía.
 
 
 - PRIORIDAD MEDIA
 
-      Buen día [Persona a quien se dirige],
+      Buen día [@Persona a quien se dirige],
 
       Hemos recibido su solicitud, le informaremos cualquier avance por esta vía.
 
@@ -32,7 +32,7 @@ Al dar la primer respuesta al cliente se investiga sobre que pudo haber causado 
 > Se dará únicamente la estructura base para responder los siguientes casos<br> 
 - Solución definitiva<br>
 
-      Buen día [Persona a quien se dirige],
+      Buen día [@Persona a quien se dirige],
       
       
 - Traslado del caso a desarrollo<br>
