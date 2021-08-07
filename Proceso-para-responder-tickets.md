@@ -34,6 +34,7 @@ Al dar la primer respuesta al cliente se investiga sobre que pudo haber causado 
 
       Buen día [@Persona a quien se dirige],
       
+      []
       
 - Traslado del caso a desarrollo<br>
 
