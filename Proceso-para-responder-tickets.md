@@ -36,6 +36,11 @@ Al dar la primer respuesta al cliente se investiga sobre que pudo haber causado 
       
       
 - Traslado del caso a desarrollo<br>
+
+      Buen día [@Persona a quien se dirige],
+     
+      Hemos trasladado su caso a desarrollo, al tener nosotros información se notificara sobre los avances.
+
 - Solicitar información especifica sobre la incidencia<br>
 - Solicitar apoyo para replicar el error con el cliente<br>
 - Pedir ventanas de tiempo para trasladar la solución a producción
