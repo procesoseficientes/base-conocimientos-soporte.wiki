@@ -34,7 +34,19 @@ Al dar la primer respuesta al cliente se investiga sobre que pudo haber causado 
 
       Buen día [@Persona a quien se dirige],
       
-      []
+      Hemos validado la información, la causa del problema se debía a [explicación]
+
+      Para corregir el problema se [explicación de como se llego a la solución]
+
+      [Adjuntar imágenes o videos]
+
+      Actualmente la solución es [explicar si la solución es definitiva o parcial], [Seguimiento que se le dará]
+
+      [Solicitar validaciones al cliente para verificar que el problema fue solucionado]
+
+      [Solicitar ventana de tiempo para que los cambios realizados en QA sean pasados a Producción]
+
+      Quedamos al pendiente de cualquier duda o información que necesite. 
       
 - Traslado del caso a desarrollo<br>
 
@@ -43,6 +55,10 @@ Al dar la primer respuesta al cliente se investiga sobre que pudo haber causado 
       Hemos trasladado su caso a desarrollo, al tener nosotros información se notificara sobre los avances.
 
 - Solicitar información especifica sobre la incidencia<br>
+
+      Buen día [@Persona a quien se dirige],
+
+      Hemos recibido su solicitud, 
 - Solicitar apoyo para replicar el error con el cliente<br>
 - Pedir ventanas de tiempo para trasladar la solución a producción
   
