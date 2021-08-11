@@ -6,9 +6,11 @@
 
 * [Como cancelar una tarea que ya fue pickeada](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Como-cancelar-una-tarea-que-ya-fue-pickeada)
 
-* [Web Service e IIS](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Web-Service-y-IIS)
-
 * [Cambiar esquema en Base de datos](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Cambiar-el-schema-en-la-base-de-datos)
+
+* [Proceso para responder tickets](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Proceso-para-responder-tickets)
+
+* [Web Service e IIS](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Web-Service-y-IIS)
 
 * [SAE](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/SAE)
 
