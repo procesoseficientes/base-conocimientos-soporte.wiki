@@ -26,7 +26,8 @@ Al dar la primer respuesta al cliente se investiga sobre que pudo haber causado 
 > se procede a responder al cliente
 - Al tener bloqueos o abarcar temas fuera de nuestra comprensión 
 > se pide el apoyo al encargado del área, al encargado del área de QA o al desarrollador en turno para agilizar el proceso
-
+- SUB PASOS
+> 1. identificar el escenario de error
 ### 3. Responder al cliente
 ---
 > Se dará únicamente la estructura base para responder los siguientes casos<br> 
