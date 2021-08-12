@@ -30,7 +30,7 @@ Al dar la primer respuesta al cliente se investiga sobre que pudo haber causado 
 > 5. Identificar si es un problema del móvil (Inspect con adb)<br><br>
 
 >  EN LOS CASOS QUE APLIQUEN <br><br>
->  Si no se identifica el problema, escalar a desarrollo con un ticket (ADJUNTAR EVIDENCIA: imágenes, capturas o videos, archivos de trace, captura de inspec en la pestaña del network y toda la información del ticket.)
+>  Si no se identifica el problema, escalar a desarrollo con un ticket (Adjuntar evidencia: imágenes, capturas o videos, archivos de trace, captura de inspect en la pestaña del network y toda la información del ticket.)
 
 - Al tener la solución y realizar la corrección
 > se procede a responder al cliente
