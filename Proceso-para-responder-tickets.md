@@ -22,12 +22,20 @@ Los mensajes de primer respuesta son necesarios enterar al cliente de que su sol
 ### 2. Investigación de incidencia
 ---
 Al dar la primer respuesta al cliente se investiga sobre que pudo haber causado el error.
+- SUB PASOS
+> 1. Identificar el escenario de error<br>
+> 2. Replicar el escenario de error<br>
+> 3. Verificación de data y configuración<br>
+> 4. Verificar si es una salida de un SP (Usar un TRACE)<br>
+> 5. Identificar si es un problema del móvil (Inspect con adb)<br><br>
+
+>  EN LOS CASOS QUE APLIQUEN <br><br>
+>  Si no se identifica el problema, escalar a desarrollo con un ticket (ADJUNTAR EVIDENCIA: imágenes, capturas o videos, archivos de trace, captura de inspec en la pestaña del network y toda la información del ticket.)
+
 - Al tener la solución y realizar la corrección
 > se procede a responder al cliente
 - Al tener bloqueos o abarcar temas fuera de nuestra comprensión 
 > se pide el apoyo al encargado del área, al encargado del área de QA o al desarrollador en turno para agilizar el proceso
-- SUB PASOS
-> 1. identificar el escenario de error
 ### 3. Responder al cliente
 ---
 > Se dará únicamente la estructura base para responder los siguientes casos<br> 
