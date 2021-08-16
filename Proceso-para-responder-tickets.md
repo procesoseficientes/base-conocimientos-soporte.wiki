@@ -17,7 +17,7 @@ Los mensajes de primer respuesta son necesarios enterar al cliente de que su sol
 
       Buen día [@Persona a quien se dirige],
 
-      Hemos recibido su solicitud, le informaremos cualquier avance por esta vía.
+      Hemos recibido su solicitud, le estaremos informando cualquier avance por esta vía.
 
 ### 2. Investigación de incidencia
 ---
