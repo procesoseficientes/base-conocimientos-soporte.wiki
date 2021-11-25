@@ -16,3 +16,6 @@
 ## - PASOS PARA REPLICA DE FACTURA
 1. Entrar a la tabla **SONDA_SALES_ORDER_HEADER** o **SONDA_POS_INVOICE_HEADER** y realizar la consulta para mostrar las facturas realizadas de la fecha de la réplica agregando el código de la ruta que se ubica en la columna POS_TERMINAL para que sea más precisa la búsqueda. Después de haber realizado esta consulta se tiene que verificar si los números de las facturas no fueron afectados.
 > Verificamos si el correlativo fue alterado este se mostraría de la siguiente forma, factura 100021 y factura 100023 
+
+2. Para realizar la réplica de la factura 100022 nos dirigimos a la tabla **SONDA_POS_RES_SAT**, y se procede a modificar el campo **AUTH_CURRENT_DOC** al número de la factura que se va a realizar en este caso 100022.
+> (*Guardar el número de factura que tenía este campo para que la secuencia no se vea afectada) cabe destacar que se tiene que hacer la modificación únicamente a la ruta que se realizara la réplica. (Para proceder con este paso se debe de desactivar el trigger llamado PREVENT_LOWER_DOCUMENT propio de la tabla SONDA_POS_RES_SAT para que se permita modificar la secuencia ya que si este no es deshabilitado no se realizara la actualización)
