@@ -31,5 +31,5 @@
 6. Cambiar el correlativo en la tabla **SONDA_POS_RES_SAT** a la que estaba anteriormente para que esta siga el correlativo que llevaba con anterioridad en este caso el **AUTH_CURRENT_DOC** se actualizaría nuevamente a 100023, después de esto se debe de activar nueva mente el trigger **PREVENT_LOWER_DOCUMENT**.
 > Recuerda habilitar el trigger nuevamente ya que este permite que las facturas tengan la asignación del numero del documento para que las facturas sigan su correlativo adecuadamente. 
 ***
-<br><br>
+<br>
  ¡¡ Listo, la factura ya está replicada en la base de datos intermedia, en la base de datos de sonda y el numero de la factura sigue su correlativo. !!
