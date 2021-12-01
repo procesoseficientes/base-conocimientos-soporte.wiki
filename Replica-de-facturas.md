@@ -26,3 +26,9 @@
 4. Cuando el pedido realizado se muestre en la base de datos en la tabla SONDA_SALES_ORDER_HEADER O SONDA_POS_INVOICE_HEADER con el número de factura que le hemos asignado, actualizamos el campo IS_READY_TO_SEND a 1 para que esta factura se replique en el ERP. 
 > El JOB para la sincronización de datos tarda 10 min en reenviar las facturas a la base de datos intermedia. 
 
+5. Cuando la factura tenga datos en las columnas **IS_POSTED** y **IS_POSTED_ERP** esto quiere decir que la factura ya fue enviada a la base de datos intermedia.
+
+6. Cambiar el correlativo en la tabla **SONDA_POS_RES_SAT** a la que estaba anteriormente para que esta siga el correlativo que llevaba con anterioridad en este caso el **AUTH_CURRENT_DOC** se actualizaría nuevamente a 100023, después de esto se debe de activar nueva mente el trigger **PREVENT_LOWER_DOCUMENT**.
+> Recuerda habilitar el trigger nuevamente ya que este permite que las facturas tengan la asignación del numero del documento para que las facturas sigan su correlativo adecuadamente. 
+
+ ¡¡ Listo, la factura ya está replicada en la base de datos intermedia, en la base de datos de sonda y el numero de la factura sigue su correlativo. !!
