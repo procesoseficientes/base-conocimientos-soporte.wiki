@@ -18,4 +18,11 @@
 > Verificamos si el correlativo fue alterado este se mostraría de la siguiente forma, factura 100021 y factura 100023 
 
 2. Para realizar la réplica de la factura 100022 nos dirigimos a la tabla **SONDA_POS_RES_SAT**, y se procede a modificar el campo **AUTH_CURRENT_DOC** al número de la factura que se va a realizar en este caso 100022.
-> (*Guardar el número de factura que tenía este campo para que la secuencia no se vea afectada) cabe destacar que se tiene que hacer la modificación únicamente a la ruta que se realizara la réplica. (Para proceder con este paso se debe de desactivar el trigger llamado PREVENT_LOWER_DOCUMENT propio de la tabla SONDA_POS_RES_SAT para que se permita modificar la secuencia ya que si este no es deshabilitado no se realizara la actualización)
+> (*Guardar el número de factura que tenía este campo para que la secuencia no se vea afectada) cabe destacar que se tiene que hacer la modificación únicamente a la ruta que se realizara la réplica. (Para proceder con este paso se debe de desactivar el trigger llamado PREVENT_LOWER_DOCUMENT propio de la tabla SONDA_POS_RES_SAT para que se permita modificar la secuencia ya que si este no es deshabilitado no se realizara la actualización de la información)
+
+3. Seguido de cambiar el numero de la factura la cual queremos replicar iniciamos sesión en el APK de sonda con los datos de la ruta que se está solicitando la réplica, se busca al cliente y se realiza el pedido exactamente como se muestra en la factura proporcionada o los datos dados específicamente.
+> Las credenciales para iniciar sesión en el APK se deben de buscar en la tabla **SWIFT_USER** (Paso 2 de tablas necesarias), cabe resaltar para que la factura se replique en la base de datos se tiene que tener conexión a internet además que la replica se estará mostrando dentro de los primeros 3 min y la replica de la misma en la base de datos intermedia se corre en 10 min (Verificar duración del JOB para envió de facturas).
+
+4. Cuando el pedido realizado se muestre en la base de datos en la tabla SONDA_SALES_ORDER_HEADER O SONDA_POS_INVOICE_HEADER con el número de factura que le hemos asignado, actualizamos el campo IS_READY_TO_SEND a 1 para que esta factura se replique en el ERP. 
+> El JOB para la sincronización de datos tarda 10 min en reenviar las facturas a la base de datos intermedia. 
+
