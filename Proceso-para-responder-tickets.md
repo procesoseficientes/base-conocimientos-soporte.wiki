@@ -1,6 +1,6 @@
 ### 1. Primer respuesta
 ---
-Los mensajes de primer respuesta son necesarios enterar al cliente de que su solicitud fue recibida, esta solicitudes pueden ser urgentes o de prioridad media, en este caso se responderían de esta manera.
+Los mensajes de primer respuesta son necesarios para enterar al cliente de que su solicitud fue recibida, esta solicitudes pueden ser urgentes o de prioridad media, en este caso se responderían de esta manera.
 > El saludo inicial se agrega dependiendo el tiempo actual<br> 
    -buen día<br>
    -buena tarde<br>
@@ -67,8 +67,22 @@ Al dar la primer respuesta al cliente se investiga sobre que pudo haber causado 
 
       Buen día [@Persona a quien se dirige],
 
-      Hemos recibido su solicitud, 
+      Hemos recibido su solicitud, podría proveernos mas información sobre la incidencia por favor, quedo al pendiente.
+ 
 - Solicitar apoyo para replicar el error con el cliente<br>
-- Pedir ventanas de tiempo para trasladar la solución a producción
-  
 
+      Buen día [@Persona a quien se dirige],
+
+      Se a realizado la investigación inicial sobre la incidencia y desearíamos tener mas información sobre lo sucedido, 
+      
+      de ser posible podríamos tener una reunión para aclarar distintos puntos sobre la incidencia.
+
+      Quedo al pendiente, saludos.
+
+- Pedir ventanas de tiempo para trasladar cambios a producción
+  
+      Buen día [@Persona a quien se dirige],
+
+      [Explicación sobre las modificaciones realizadas], por lo que solicito una ventana de tiempo para actualizar la información en productivo. 
+
+      Quedo al pendiente, saludos.
