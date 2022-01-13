@@ -39,6 +39,19 @@ Al dar la primer respuesta al cliente se investiga sobre que pudo haber causado 
 ### 3. Responder al cliente
 ---
 > Se dará únicamente la estructura base para responder los siguientes casos<br> 
+
+- Al realizar algún cambio solicitado por el cliente<br>
+> Se a realizado la modificación de clientes<br>
+> Se a realizado la depuración de licencias<br>
+> Se a realizado la actualización de estados <br>
+> Se a regularizado la información de lo solicitado.<br>
+
+      Buen día [@Persona a quien se dirige],
+     
+      Se a realizado [Explicación sobre modificación].
+
+      Cualquier duda o mas información estamos a la orden. 
+
 - Solución definitiva<br>
 
       Buen día [@Persona a quien se dirige],
