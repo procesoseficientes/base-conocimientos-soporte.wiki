@@ -11,7 +11,8 @@ Se necesita habilitar la opción del ADB que tiene incorporada BlueStacks.
 (Ejemplo: cd C:\adb\platform-tools)<br>
 
 2. Utilizamos el siguiente comando en CMD ( Adb connect 127.0.0.1:5555 ), al tener la conexión activa entra al navegador que uses y ingresa a la siguiente página. 
-> Como nota, la página va a variar dependiendo del navegador que tengas, adjunto las direcciones de 3 navegadores distintos.
+
+> Como nota, la página va a variar dependiendo del navegador que tengas, adjunto las direcciones de 3 navegadores distintos. <br>
 > edge://inspect/#devices <br>
 > chrome://inspect/#devices <br>
 > opera://inspect/#divices <br>
