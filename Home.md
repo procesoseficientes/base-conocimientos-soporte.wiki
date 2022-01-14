@@ -5,6 +5,7 @@
 * [Acceso a ambientes corporativos](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Accesos-a-ambientes-corporativos)
 * [Proceso para responder tickets](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Proceso-para-responder-tickets)
 * [Replica de facturas](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Replica-de-facturas)
+* [Debugg con BlueStack](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Debugg-con-chrome)
 
 ### SOPORTE
 ---
@@ -17,15 +18,6 @@
 * [Web Service e IIS](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Web-Service-y-IIS)
 
 * [SAE](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/SAE)
-
-### DEBUGGING
----
-#### Móvil
-
-* [Conectar BlueStacks a debugg de crhome](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Conectar-BlueStacks-a-debugg-de-crhome)
-
-#### Computador
-
 
 ### PROYECTOS
 ---
