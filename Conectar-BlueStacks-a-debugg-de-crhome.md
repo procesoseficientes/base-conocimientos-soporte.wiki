@@ -17,5 +17,5 @@ Se necesita habilitar la opción del ADB que tiene incorporada BlueStacks.
 > chrome://inspect/#devices <br>
 > opera://inspect/#divices <br>
 
-
+3. Entra a BlueStacks, abre la aplicación y espera hasta que te aparezca la conexión y listo. 
 
