@@ -2,6 +2,7 @@
 
 ### SUP
 ---
+* [Copia de Seguridad en base de datos](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Proceso-de-copias-de-seguridad-en-la-base-de-datos.)
 * [Acceso a ambientes corporativos](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Accesos-a-ambientes-corporativos)
 * [Proceso para responder tickets](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Proceso-para-responder-tickets)
 * [Replica de facturas](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Replica-de-facturas)
