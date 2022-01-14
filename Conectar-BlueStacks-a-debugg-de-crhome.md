@@ -1,6 +1,6 @@
 ## Dependencias
-- Android Debug Bridge (adb) 
-[ADB Android](https://developer.android.com/studio/releases/platform-tools)<br>
+- Android Debug Bridge (adb) <br>
+[ADB Android](https://developer.android.com/studio/releases/platform-tools)
 
 ## Instrucciones
 Se necesita habilitar la opción del ADB que tiene incorporada BlueStacks.
