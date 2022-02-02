@@ -38,6 +38,7 @@
 
 
 ### BD
+---
 * [Bloqueos SQL](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Bloqueos-SQL#identificar-y-eliminar-bloqueos)
 
 
