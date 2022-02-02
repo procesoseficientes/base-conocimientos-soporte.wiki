@@ -1,4 +1,60 @@
 ***
+# MÉTODO 1
+##
+En la tabla **POS_INVOICE_HEADER** verificamos todas las facturas con un `SELECT * FROM DIPROCOM.SONDA_POS_INVOICE_HEADER WHERE POSTED_DATETIME >= 'FECHA_ACTUAL' AND POSTED_BY = '$RUTA'`<br>
+Verificamos dónde se interrumpe la secuencia en el número de factura.
+#
+En la tabla **INVOICE_LOG_EXISTS** agregamos lo siguiente a la consulta predeterminada,
+`WHERE LOG_DATETIME >= 'FECHA_ACTUAL' and CODE_ROUTE = $CODE_ROUTE`
+
+Abrimos un XML cualquiera pero preferiblemente que comience con **<Data><invoice><invoiceId>** para modificarlo y agregar los datos de nuestra factura.
+
+Los datos que vamos a modificar en el XML son: <br>
+```
+<InvoiceId>$InvoiceId<InvoiceId>
+<ClientId>$ClientId<ClientId>
+<ClientName>$ClientName<ClientName>
+<Gps>0,0<Gps>
+<TotalAmount>$TotalAmount<TotalAmount>
+<Image1>(Vacío)</Image1>
+<CashAmount>$CashAmount<CashAmount>
+<TaskId>$TaskId<TaskId>
+```
+
+Para encontrar el TaskId hacemos `SELECT * FROM DIPROCOM.SONDA_ROUTE_PLAN WHERE CODE_ROUTE = $CODE_ROUTE AND RELATED_CLIENT_CODE = $RELATED_CLIENT_CODE`
+#
+En `<InvoiceDetail>` Modificamos: <br>
+```
+<InvoiceId>$InvoiceId<InvoiceId>
+<Sku>$Sku<Sku>
+<SkuName>$SkuName<SkuName>
+<Qty>$Qty<Qty>
+<Price>$Price<Price>
+<TotalLine>$TotalLine<TotalLine>
+<ComboReference>$ComboReference</ComboReference>
+```
+#
+Luego de modificar el XML lo copiamos completo y lo pegamos en el **@XML = '(PEGAR_AQUI)'** del siguiente procedimiento y lo ejecutamos. <br>
+```
+EXEC [DIPROCOM].[SONDA_SP_ADD_INVOICE_BY_XML]
+		@XML = '',@JSON=''
+```
+#
+Para verificar que todo se agregó correctamente hacemos las dos consultas juntas para ver que la información concuerde.
+```
+SELECT * FROM DIPROCOM.SONDA_POS_INVOICE_HEADER WHERE POSTED_DATETIME >= 'FECHA_ACTUAL' AND POSTED_BY = '$RUTA'
+SELECT * FROM DIPROCOM.SONDA_POS_INVOICE_DETAIL WHERE ID = #ID AND INVOICE_ID = $INVOICE_ID 
+```
+
+Hacemos un `UPDATE DIPROCOM.SONDA_POS_INVOICE_HEADER SET IS_READY_TO_SEND = 1 WHERE POSTED_DATETIME >= 'FECHA_ACTUAL' AND POSTED_BY = '$RUTA' AND INVOICE_ID = $INVOICE_ID AND ID = $ID` para que esta factura se replique en el ERP.
+##
+Por ultimo buscamos el Job Sinchronizeinfo y lo ejecutamos.
+
+Para verificar que se se ejecutó correctamente hacemos un `SELECT * FROM DIPROCOM.SONDA_POS_INVOICE_HEADER WHERE POSTED_DATETIME >= 'FECHA_ACTUAL' AND POSTED_BY = '$RUTA' AND INVOICE_ID = $INVOICE_ID AND ID = $ID`
+Cuando la factura tenga datos en las columnas IS_POSTED y IS_POSTED_ERP esto quiere decir que la factura ya fue enviada a la base de datos intermedia.
+***
+# MÉTODO 2
+## 
 ## - TABLAS NECESARIAS PARA REALIZAR REPLICA 
 1. Entrar a la tabla SONDA_SALES_ORDER_HEADER O SONDA_POS_INVOICE_HEADER 
 > En estas tablas se muestra la información de los encabezados de las facturas que se han realizado en el día
