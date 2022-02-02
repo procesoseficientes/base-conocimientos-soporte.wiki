@@ -36,5 +36,10 @@
 * Interfaz WMS
 * Sonda Mayoreo
 
+
+### BD
+* [Bloqueos SQL](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Bloqueos-SQL#identificar-y-eliminar-bloqueos)
+
+
 # Como contribuir con la wiki
 [Sintaxis md (Lenguaje de la wiki)](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
