@@ -301,7 +301,7 @@ IF (msdb.dbo.fn_syspolicy_is_automation_enabled() != 1)
 ```
 2. _Purge history._<br>
 `EXEC msdb.dbo.sp_syspolicy_purge_history`<br>
-3. Erase Phantom System Health Records._<br>
+3. _Erase Phantom System Health Records._<br>
 ```
 if ('$(ESCAPE_SQUOTE(INST))' -eq 'MSSQLSERVER') {$a = '\DEFAULT'} ELSE {$a = ''};
 (Get-Item SQLSERVER:\SQLPolicy\$(ESCAPE_NONE(SRVR))$a).EraseSystemHealthPhantomRecords()
