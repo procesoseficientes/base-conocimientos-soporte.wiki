@@ -306,3 +306,4 @@ IF (msdb.dbo.fn_syspolicy_is_automation_enabled() != 1)
 if ('$(ESCAPE_SQUOTE(INST))' -eq 'MSSQLSERVER') {$a = '\DEFAULT'} ELSE {$a = ''};
 (Get-Item SQLSERVER:\SQLPolicy\$(ESCAPE_NONE(SRVR))$a).EraseSystemHealthPhantomRecords()
 ```
+###
