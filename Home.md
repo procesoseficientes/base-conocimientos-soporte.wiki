@@ -19,8 +19,10 @@
 * [Web Service e IIS](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Web-Service-y-IIS)
 
 * [SAE - alza](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/verificacion-si-el-documento-llego-a-SAE)
+
 * [Interfaces SAP FERCO](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/SAE)
 
+* [Razón de bloqueo de inventario](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Raz%C3%B3n-del-bloqueo-de-inventario)
 
 ### PROYECTOS
 ---
