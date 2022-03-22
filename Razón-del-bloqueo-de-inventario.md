@@ -1,6 +1,6 @@
 ***
 # ENCONTRAR RAZON AL BLOQUEO DE INVENTARIO
-El siguiente Query es para que nos muestre la razón de por qué está bloqueado el inventario.
+El siguiente Query es para que nos muestre el por qué del bloqueo de inventario.
 ***
 
 ```
@@ -16,8 +16,8 @@ rdh.TASK_ID,
 rdh.POSTED_RESPONSE, 
 rdh.IS_POSTED_ERP,
 CASE
-WHEN rdh.IS_AUTHORIZED = 0 THEN'No se autorizó por el usuario'
-WHEN rdh.IS_AUTHORIZED = 1 AND ISNULL(rdh.POSTED_RESPONSE, '') = ''  THEN 'Error de Interfaz'
+WHEN rdh.IS_AUTHORIZED = 0 THEN 'No se autorizó por el usuario'
+WHEN rdh.IS_AUTHORIZED = 1 AND ISNULL(rdh.POSTED_RESPONSE, '') = '' THEN 'Error de Interfaz'
 ELSE 'Error en ERP'
 END AS TIPO_DE_ERROR
 FROM ferco.OP_WMS_TASK_LIST tl INNER JOIN 
