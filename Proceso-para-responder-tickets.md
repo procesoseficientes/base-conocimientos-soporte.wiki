@@ -76,6 +76,8 @@ Al dar la primer respuesta al cliente se investiga sobre que pudo haber causado 
      
       Hemos trasladado su caso a desarrollo, al tener nosotros información se notificara sobre los avances.
 
+Agregar como nota privada el numero de tarea de diagnostico creada al equipo de QA
+
 - Solicitar información especifica sobre la incidencia<br>
 
       Buen día [@Persona a quien se dirige],
