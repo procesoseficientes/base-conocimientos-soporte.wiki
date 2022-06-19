@@ -76,8 +76,6 @@ Al dar la primer respuesta al cliente se investiga sobre que pudo haber causado 
      
       Hemos trasladado su caso a desarrollo, al tener nosotros información se notificara sobre los avances.
 
-Agregar como nota privada el numero de tarea de diagnostico creada al equipo de QA
-
 - Solicitar información especifica sobre la incidencia<br>
 
       Buen día [@Persona a quien se dirige],
@@ -101,3 +99,10 @@ Agregar como nota privada el numero de tarea de diagnostico creada al equipo de 
       [Explicación sobre las modificaciones realizadas], por lo que solicito una ventana de tiempo para actualizar la información en productivo. 
 
       Quedo al pendiente, saludos.
+
+### 4. Escalar con desarrollo
+
+-Agregar como nota privada el numero de tarea de diagnostico creada al equipo de QA. 
+-Tarea debe ser asignada al sprint actual
+-Tarea debe ser prioridad alta
+
