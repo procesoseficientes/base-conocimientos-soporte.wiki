@@ -102,7 +102,7 @@ Al dar la primer respuesta al cliente se investiga sobre que pudo haber causado 
 
 ### 4. Escalar con desarrollo
 
--Agregar como nota privada el numero de tarea de diagnostico creada al equipo de QA. 
--Tarea debe ser asignada al sprint actual
--Tarea debe ser prioridad alta
+- Agregar como nota privada el numero de tarea de diagnostico creada al equipo de QA. 
+- Tarea debe ser asignada al sprint actual
+- Tarea debe ser prioridad alta
 
