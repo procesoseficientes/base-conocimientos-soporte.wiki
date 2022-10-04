@@ -1,10 +1,10 @@
-## 2. ¿Cómo realizar el paso a producción?
+## 1. ¿Cómo realizar el paso a producción?
 El paso a producción es cuando todas las funciones realizadas anteriormente en una ambiente de prueba están listas para cargarlas en el ambiente de producción, es decir, el usuario final.
 
-### 2.1 REALIZAR COMPARE DE LAS BASES DE DATOS
+### 1.1 [REALIZAR COMPARE DE LAS BASES DE DATOS](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/COMPARE-BASE-DE-DATOS)
 Se realiza una comparación de la base de datos que se va a modificar y la base de datos del ambiente de prueba para verificar que archivos se pueden mantener y que archivos se pueden eliminar.
 
-### 2.2 VERIFICACIÓN DE CHECKLIST
+### 1.2 VERIFICACIÓN DE CHECKLIST
 Realizar los pasos e ir atendiéndolos simultáneamente como se explica a continuación.
 > Existen 3 maneras de llenar el checklist<br>
 OK: Cuando el paso se realizó de manera exitosa.<br>
