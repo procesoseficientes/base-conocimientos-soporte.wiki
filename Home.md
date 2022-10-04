@@ -25,6 +25,8 @@
 
 * [Razón de bloqueo de inventario](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Raz%C3%B3n-del-bloqueo-de-inventario)
 
+* [Realizar un paso a producción](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/PASOS-PARA-REALIZAR-UN-PASO-A-PRODUCCIÓN)
+
 ### PROYECTOS
 ---
 * [Sonda Presales](https://github.com/procesoseficientes/guia-cliente/blob/master/Sonda.configREADME.md)
