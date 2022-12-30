@@ -29,6 +29,8 @@
 
 * [Reabrir tareas en WMS](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Reabrir-tareas-de-WMS)
 
+* [Realizar un BackUp de base de datos y restaurarlo]
+
 ### PROYECTOS
 ---
 * [Sonda Presales](https://github.com/procesoseficientes/guia-cliente/blob/master/Sonda.configREADME.md)
