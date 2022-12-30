@@ -27,6 +27,8 @@
 
 * [Realizar un paso a producción](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/PASOS-PARA-REALIZAR-UN-PASO-A-PRODUCCIÓN)
 
+* [Reabrir tareas en WMS](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Reabrir-tareas-de-WMS)
+
 ### PROYECTOS
 ---
 * [Sonda Presales](https://github.com/procesoseficientes/guia-cliente/blob/master/Sonda.configREADME.md)
