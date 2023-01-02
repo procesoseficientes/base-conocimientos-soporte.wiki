@@ -2,7 +2,7 @@
 El BackUp es una copia de seguridad de los datos realizada en un soporte de almacenamiento. Al hacer un BackUp, se crea una copia de seguridad de los datos a partir de la cual se pueden restaurar posteriormente en caso de pérdida.
 
 ## 1.1 Realizar un BackUp de una base de datos.
-Para realizar el BackUp de una base de datos, nos dirigimos al servidor el cual necesitamos la copia de seguridad o bien, podríamos realizarlo desde nuestro escritorio en el Microsoft SQL Management Studio 18, conectándonos a las credenciales del servidor a trabajar.
+Para realizar el BackUp de una base de datos, nos dirigimos al servidor el cual necesitamos la copia de seguridad o bien, podríamos realizarlo desde nuestro escritorio en el Microsoft SQL Management Studio 18, conectándonos a las [credenciales](https://procesoseficientescom-my.sharepoint.com/personal/jonatan_p_procesoseficientes_com/_layouts/15/Doc.aspx?sourcedoc={ba198208-eeac-42fa-b482-3ae012455f0a}&action=edit&wd=target%28Inicio.one%7C74a54dc6-a65b-4c7f-b4fc-088a0d7895c5%2FBienvenida%7C97e4df80-5b49-4ed0-86ab-036b772311b3%2F%29&wdorigin=NavigationUrl) del servidor a trabajar.
 
 ## 1.2 Seleccionar la base de datos.
 Una vez estemos conectados al servidor a trabajar, seleccionamos la base de datos y cuando la tengamos seleccionada:
@@ -21,7 +21,7 @@ Cuando el BackUp esté realizado con éxito. Nos dirigimos a la ruta del servido
 El objetivo de una restauración completa de la base de datos es restaurar toda la base de datos. Durante el proceso de restauración, la base de datos completa se encuentra sin conexión.
 
 ## 2.1 Restaurar el BackUp
-Para restaurar el BackUp que creamos anteriormente, lo podemos realizar desde nuestro escritorio iniciando el Microsoft SQL Management Studio 18, conectándonos a las credenciales del servidor en el que estamos trabajando. Cuando despleguemos la conexión en el SQL, nos aparecerá la carpeta **DATABASES** una vez la tengamos seleccionada:
+Para restaurar el BackUp que creamos anteriormente, lo podemos realizar desde nuestro escritorio iniciando el Microsoft SQL Management Studio 18, conectándonos a las [credenciales](https://procesoseficientescom-my.sharepoint.com/personal/jonatan_p_procesoseficientes_com/_layouts/15/Doc.aspx?sourcedoc={ba198208-eeac-42fa-b482-3ae012455f0a}&action=edit&wd=target%28Inicio.one%7C74a54dc6-a65b-4c7f-b4fc-088a0d7895c5%2FBienvenida%7C97e4df80-5b49-4ed0-86ab-036b772311b3%2F%29&wdorigin=NavigationUrl) del servidor en el que estamos trabajando. Cuando despleguemos la conexión en el SQL, nos aparecerá la carpeta **DATABASES** una vez la tengamos seleccionada:
 
 **PRESIONAR CLICK DERECHO ➜ RESTORE DATABASE...**
 
