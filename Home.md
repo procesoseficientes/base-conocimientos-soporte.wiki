@@ -42,7 +42,7 @@
 
 ### IMPLEMENTACIONES
 ---
-* Interfaz WMS
+* [WMS](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Implementar-ambiente-WMS)
 * Sonda Mayoreo
 
 
