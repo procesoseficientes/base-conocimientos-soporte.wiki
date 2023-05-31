@@ -31,6 +31,8 @@
 
 * [Realizar un BackUp de base de datos y restaurarlo](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/PASOS-PARA-REALIZAR-UN-BACKUP-DE-BASE-DE-DATOS-Y-RESTAURARLO)
 
+* [Regularizar Data Master Pack](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Regularizar-Data-de-Master-Pack)
+
 ### PROYECTOS
 ---
 * [Sonda Presales](https://github.com/procesoseficientes/guia-cliente/blob/master/Sonda.configREADME.md)
