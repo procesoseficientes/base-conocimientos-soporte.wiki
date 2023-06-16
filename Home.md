@@ -52,6 +52,7 @@
 ---
 * [Bloqueos SQL](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Bloqueos-SQL#identificar-y-eliminar-bloqueos)
 * [Job's](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Job's)
+* [Contenido de Tablas de BD WMS](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Contenido-de-Tablas-de-BD-WMS)
 
 # Como contribuir con la wiki
 [Sintaxis md (Lenguaje de la wiki)](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
