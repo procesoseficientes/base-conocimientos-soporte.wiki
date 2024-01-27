@@ -33,6 +33,8 @@
 
 * [Regularizar Data Master Pack](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Regularizar-Data-de-Master-Pack)
 
+* [Migrar ruta de Sonda](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Migrar-ruta-de-sonda)
+
 ### PROYECTOS
 ---
 * [Sonda Presales](https://github.com/procesoseficientes/guia-cliente/blob/master/Sonda.configREADME.md)
