@@ -3,3 +3,11 @@
 3. ejecutar el comando desde un powerShell como administrador
 `nssm install 3pl-server-sv-0 "C:\Program Files (x86)\nodejs\node.exe" C:\Mobility\SV\3pl-server\src\server.js`
 
+## Instalar el servicio con qckwinsvc
+1. Instalar node 12.14.1 en el servidor
+2. Ejecutar en un cmd como admin `npm install qckwinsvc -g`
+3. Ejecutar qckwinsvc y proporcionar los datos:
+![image](https://github.com/procesoseficientes/base-conocimientos-soporte/assets/98624462/97c38e9d-202f-44fc-ab87-39aac3da3bec)
+4. Entrar a la carpeta daemon que se crea al instalar el servicio y modificar el xml en la linea de working directory ya que por defecto se crea c:/usuario y queremos que el directorio sea la carpeta del backend
+![image](https://github.com/procesoseficientes/base-conocimientos-soporte/assets/98624462/59ba0951-1ed6-4a01-aa3d-55b2aaab0dd8)
+
