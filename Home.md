@@ -57,6 +57,7 @@
 * [Contenido de Tablas de BD WMS](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Contenido-de-Tablas-de-BD-WMS)
 * [Contenido de Tablas de BD sonda](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Contenido-de-Tablas-de-BD-Sonda)
 * [Crear diagrama E-R](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Crear-Diagrama-Entidad%E2%80%90Relaci%C3%B3n-de-BD)
+* [Migración de data entre BD's](https://github.com/procesoseficientes/base-conocimientos-soporte/wiki/Migraci%C3%B3n-de-datos-de-una-BD-a-otra)
 
 # Como contribuir con la wiki
 [Sintaxis md (Lenguaje de la wiki)](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
